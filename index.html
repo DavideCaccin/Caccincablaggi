@@ -14,7 +14,7 @@ gtag('config', 'G-CBG6CS22TY');
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="LOGO.jpg">
 
-    <title>Caccin Cablaggi | Quadri Elettrici Industriali, Assemblaggi in Serie e Impianti Civili Pianiga</title>
+    <title>Caccin Cablaggi | Quadri Elettrici e Impianti a Pianiga (VE)</title>
     <meta name="description" content="Cablaggio conto terzi di quadri elettrici ed elettropneumatici, assemblaggi elettromeccanici in serie per aziende ed impianti elettrici civili a Pianiga, Padova e Venezia.">
     <meta name="keywords" content="quadri elettrici, cablaggi industriali, assemblaggio conto terzi, montaggi in serie, automazione industriale, impianti elettrici civili, elettricista pianiga, cablaggio quadri conto terzi">
     <meta name="author" content="Caccin Cablaggi">
@@ -833,10 +833,10 @@ gtag('config', 'G-CBG6CS22TY');
             transform: translateX(3px);
         }
 
-      #topButton {
-        bottom: 165px !important;
-        right: 15px;
-    }
+     #topButton {
+    bottom: 20px !important;
+    right: 95px !important;
+}
         footer {
             background: #003333;
             color: white;
@@ -1274,11 +1274,11 @@ gtag('config', 'G-CBG6CS22TY');
                     <div class="card">
                         <h3>Lavorazione Richiesta</h3>
                         <div style="text-align: left; margin-top: 10px;">
-                            <label><input type="checkbox" class="tipo-lav-cb" name="🔧 Servizio Richiesto[]" value="Quadro elettrico"> Cablaggio quadro elettrico</label>
-                            <label><input type="checkbox" class="tipo-lav-cb" name="🔧 Servizio Richiesto[]" value="Quadro elettropneumatico"> Cablaggio quadro elettropneumatico</label>
-                            <label><input type="checkbox" class="tipo-lav-cb" name="🔧 Servizio Richiesto[]" value="Assemblaggio elettromeccanico"> Assemblaggio elettromeccanico complessivo</label>
-                            <label><input type="checkbox" class="tipo-lav-cb" name="🔧 Servizio Richiesto[]" value="Montaggio Meccanico Serie"> Montaggio meccanico in serie</label>
-                            <label><input type="checkbox" class="tipo-lav-cb" name="🔧 Servizio Richiesto[]" value="Altro"> Altro / Da capitolato</label>
+                            <label><input type="checkbox" class="tipo-lav-cb" name="🔧 Servizio Richiesto" value="Quadro elettrico"> Cablaggio quadro elettrico</label>
+                            <label><input type="checkbox" class="tipo-lav-cb" name="🔧 Servizio Richiesto" value="Quadro elettropneumatico"> Cablaggio quadro elettropneumatico</label>
+                            <label><input type="checkbox" class="tipo-lav-cb" name="🔧 Servizio Richiesto" value="Assemblaggio elettromeccanico"> Assemblaggio elettromeccanico complessivo</label>
+                            <label><input type="checkbox" class="tipo-lav-cb" name="🔧 Servizio Richiesto" value="Montaggio Meccanico Serie"> Montaggio meccanico in serie</label>
+                            <label><input type="checkbox" class="tipo-lav-cb" name="🔧 Servizio Richiesto" value="Altro"> Altro / Da capitolato</label>
                         </div>
                     </div>
 
@@ -1370,14 +1370,17 @@ gtag('config', 'G-CBG6CS22TY');
                         <p style="font-size: 13px; color: #64748b; margin-bottom: 12px; line-height: 1.4;">
                             Carica i file necessari. (Se superano 12MB totali, consigliamo WeTransfer a <em>caccin.cablaggi@gmail.com</em>).
                         </p>
-                        <label>📄 Schemi Elettrici (PDF / DWG / ZIP)</label>
-                        <input type="file" id="allegato-schema" accept=".pdf,.dwg,.zip,.rar,.7z">
-                        
-                        <label>🗺️ Layout Quadro (PDF / DWG / ZIP)</label>
-                        <input type="file" id="allegato-layout" accept=".pdf,.dwg,.zip,.rar,.7z">
-                        
-                        <label>📊 Distinta Base Componenti / BOM (Excel / PDF)</label>
-                        <input type="file" id="allegato-bom" accept=".xls,.xlsx,.csv,.pdf">
+                       <label>📄 Schemi Elettrici (PDF / DWG / ZIP)</label>
+<input type="file" name="Schema Elettrico" id="allegato-schema" accept=".pdf,.dwg,.zip,.rar,.7z">
+
+<label>🗺️ Layout Quadro (PDF / DWG / ZIP)</label>
+<input type="file" name="Layout Quadro" id="allegato-layout" accept=".pdf,.dwg,.zip,.rar,.7z">
+
+<label>📊 Distinta Base Componenti / BOM (Excel / PDF)</label>
+<input type="file" name="Distinta Base" id="allegato-bom" accept=".xls,.xlsx,.csv,.pdf">
+
+<label>🔗 Link WeTransfer / Google Drive (per file pesanti)</label>
+<input type="text" name="Link File Grandi" placeholder="Incolla qui il link se i file superano 12 MB">
                     </div>
 
                     <div class="card" style="display:flex; flex-direction:column; justify-content:space-between;">
