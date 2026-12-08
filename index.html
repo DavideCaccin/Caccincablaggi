@@ -24,6 +24,9 @@ gtag('config', 'G-CBG6CS22TY');
     <meta property="og:image" content="LOGO.jpg">
     <meta property="og:description" content="Siamo partner di costruttori di macchine industriali e privati. Cablaggio quadri conto terzi, montaggi in serie e impianti elettrici civili.">
     <meta name="robots" content="index,follow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 
     <style>
     
@@ -82,7 +85,7 @@ gtag('config', 'G-CBG6CS22TY');
         }
 
         body{
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: 'Plus Jakarta Sans', 'Segoe UI', Tahoma, sans-serif;
             background:#f8fafc;
             color:#1e293b;
             overflow-x: hidden;
@@ -180,30 +183,47 @@ gtag('config', 'G-CBG6CS22TY');
             transform: translateY(-2px);
         }
 
-        /* Hero Section */
-        .hero{
-            background: linear-gradient(135deg, #005252, #003333);
-            color:white;
-            padding:55px 0;
-            position: relative;
-        }
+  /* Hero Section */
+.hero{
+    background:
+        radial-gradient(circle at 80% 20%, rgba(255, 107, 53, 0.22), transparent 45%),
+        linear-gradient(135deg, #004747 0%, #002929 100%);
+    color:white;
+    padding:70px 0;
+    position: relative;
+}
 
-        .hero h1{
-            font-size:42px;
-            margin-bottom:20px;
-            line-height:1.2;
-            font-weight: 800;
-        }
+.hero-badge{
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 18px;
+    letter-spacing: 0.3px;
+}
 
-        .hero p{
-            font-size:19px;
-            margin-bottom:35px;
-            opacity: 0.95;
-            max-width: 800px;
-            margin-left: auto;
-            margin-right: auto;
-        }
+.hero h1{
+    font-size:42px;
+    margin-bottom:20px;
+    line-height:1.2;
+    font-weight: 800;
+}
 
+.hero h1 span{
+    color: #ff8559;
+}
+
+.hero p{
+    font-size:19px;
+    margin-bottom:35px;
+    opacity: 0.95;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
         /* Hub di Sdoppiamento Immediato */
         .hero-bivio-hub {
             display: flex;
@@ -1015,7 +1035,8 @@ gtag('config', 'G-CBG6CS22TY');
 
 <section class="hero" style="text-align: center;">
     <div class="container" style="max-width: 900px; margin: auto;">
-        <h1>Cablaggio Quadri Elettrici Industriali, Assemblaggi in Serie e Impiantistica Civile</h1>
+        <div class="hero-badge">📍 Pianiga · Padova · Venezia · Nord Italia</div>
+<h1>Cablaggio Quadri Elettrici Industriali, Assemblaggi in Serie e <span>Impiantistica Civile</span></h1>
         <p>Dal prototipo speciale alla produzione di lotti industriali continui per costruttori di macchine. Forniamo anche interventi elettrici e impiantistica civile d'eccellenza sul territorio padovano e veneziano.</p>
         
         <div class="hero-bivio-hub">
