@@ -557,6 +557,31 @@ gtag('config', 'G-CBG6CS22TY');
             transform: scale(1.05) translateY(-2px);
             box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
         }
+        .fab-call {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #006666;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 6px 20px rgba(0, 102, 102, 0.3);
+    z-index: 999;
+    display: none;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+    .fab-call {
+        display: flex;
+        bottom: 15px;
+    }
+}
         
         /* Galleria e Lightbox */
         .gallery{
@@ -1036,7 +1061,11 @@ gtag('config', 'G-CBG6CS22TY');
 <div id="progress-bar"></div>
 
 <button id="topButton" title="Torna su">⬆</button>
-
+<a href="tel:+393392859037"
+   class="fab-call"
+   title="Chiama ora Caccin Cablaggi">
+    📞 <span>Chiama ora</span>
+</a>
 <a href="https://wa.me/393392859037?text=Buongiorno%2C%20avrei%20bisogno%20di%20un%20intervento%20o%20di%20un%20preventivo%20urgente."
    class="fab-emergency" target="_blank" title="Contatto Diretto Elettricista">
     💬 <span>Guasto Civile Urgente? Scrivici ora</span>
@@ -1216,15 +1245,35 @@ gtag('config', 'G-CBG6CS22TY');
         </div>
     </div>
 </section>
+    <section class="section" id="settori" style="background: #f1f5f9;">
+    <div class="container">
+        <h2>Settori e Applicazioni</h2>
+        <p class="section-intro">Esperienza pratica su diverse tipologie di macchine industriali e soluzioni residenziali.</p>
+        <div class="cards">
+            <div class="card show">
+                <h3>📦 Packaging e Confezionamento</h3>
+                <p>Quadri bordo macchina, sensori, azionamenti e cablaggi ordinati per linee di confezionamento e imballaggio.</p>
+            </div>
+            <div class="card show">
+                <h3>🏭 Movimentazione e Automazione</h3>
+                <p>Sistemi di trasporto, nastri, postazioni di lavoro e assemblaggi elettromeccanici su schema o distinta.</p>
+            </div>
+            <div class="card show">
+                <h3>🔩 Carpenteria e Montaggi in Serie</h3>
+                <p>Lavorazione in conto terzi di lotti ripetitivi, sottomoduli cablati e componenti pronti per l'integrazione.</p>
+            </div>
+            <div class="card show">
+                <h3>🏡 Casa, Uffici e Esterni</h3>
+                <p>Impianti civili, quadri di distribuzione, reti dati, automazione cancelli e ricerca guasti in zona.</p>
+            </div>
+        </div>
+    </div>
+</section>
 <section class="section" id="galleria">
     <div class="container">
         <h2>Alcune nostre realizzazioni</h2>
         <p class="section-intro">Precisione millimetrica e pulizia esecutiva in ogni nostra installazione.</p>
-        <div class="gallery">
-            <img src="quadro 1.png" alt="Dettaglio cablaggio industriale ordinato">
-            <img src="quadro 2.png" alt="Quadro elettrico bordo macchina finito">
-            <img src="quadro 3.png" alt="Assemblaggio elettromeccanico di precisione">
-        </div>
+        <div class="gallery" id="galleria-automatica"></div>
     </div>
 </section>
 
@@ -1523,7 +1572,24 @@ gtag('config', 'G-CBG6CS22TY');
         </div>
     </div>
 </section>
-
+<section class="section" id="mappa" style="background: #ffffff; border-top: 1px solid #e2e8f0;">
+    <div class="container">
+        <h2>Dove Siamo</h2>
+        <p class="section-intro">Officina a Pianiga (VE), comoda per consegne, ritiri e interventi tra Padova e Venezia.</p>
+        <div style="border-radius: 12px; overflow: hidden; box-shadow: 0 8px 25px rgba(0,0,0,0.08); border: 1px solid #e2e8f0;">
+            <iframe
+                src="https://www.google.com/maps?q=Via+Cavin+Maggiore+5,+30030+Pianiga+VE&output=embed"
+                width="100%"
+                height="360"
+                style="border:0; display:block;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Mappa Caccin Cablaggi - Via Cavin Maggiore 5, Pianiga">
+            </iframe>
+        </div>
+    </div>
+</section>
 <footer>
     <div class="container">
         <p>&copy; 2026 Caccin Cablaggi di Caccin Davide - Via Cavin Maggiore 5, Pianiga (VE). P.IVA: 04875640277</p>
@@ -1739,17 +1805,36 @@ document.querySelectorAll('input[name="🔌 Fornitura Materiale Elettrico"]').fo
         if (box) box.style.display = radio.classList.contains('compCaccin') && radio.checked ? 'block' : 'none';
     });
 });
-    // Ingrandimento foto galleria (Lightbox)
+   // Galleria automatica: cerca lavoro-1.jpg, lavoro-2.jpg ... fino a lavoro-30.jpg
+const galleriaAuto = document.getElementById('galleria-automatica');
 const lightbox = document.getElementById('lightbox');
 const lightboxImg = document.getElementById('lightboxImage');
 const closeLightbox = document.getElementById('closeLightbox');
 
-document.querySelectorAll('.gallery img').forEach(img => {
-    img.addEventListener('click', () => {
-        lightboxImg.src = img.src;
+function abilitaLightbox(imgElement) {
+    imgElement.addEventListener('click', () => {
+        lightboxImg.src = imgElement.src;
         lightbox.style.display = 'flex';
     });
-});
+}
+
+if (galleriaAuto) {
+    const maxFoto = 30;
+    for (let i = 1; i <= maxFoto; i++) {
+        const img = document.createElement('img');
+        img.src = `lavoro-${i}.jpg`;
+        img.alt = `Realizzazione impianto e quadro elettrico ${i} - Caccin Cablaggi Pianiga`;
+        img.loading = 'lazy';
+
+        // Se il file non esiste (es. lavoro-6.jpg non ancora caricato), lo nasconde senza errori
+        img.onerror = function () {
+            this.remove();
+        };
+
+        abilitaLightbox(img);
+        galleriaAuto.appendChild(img);
+    }
+}
 
 if (closeLightbox) {
     closeLightbox.addEventListener('click', () => lightbox.style.display = 'none');
@@ -1759,7 +1844,6 @@ if (lightbox) {
         if (e.target === lightbox) lightbox.style.display = 'none';
     });
 }
-
 // Barra arancione di avanzamento lettura in alto
 window.addEventListener('scroll', () => {
     const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
