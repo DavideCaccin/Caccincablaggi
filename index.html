@@ -16,7 +16,8 @@ gtag('config', 'G-CBG6CS22TY');
 
     <title>Caccin Cablaggi | Quadri Elettrici e Impianti a Pianiga (VE)</title>
     <meta name="description" content="Cablaggio conto terzi di quadri elettrici ed elettropneumatici, assemblaggi elettromeccanici in serie per aziende ed impianti elettrici civili a Pianiga, Padova e Venezia.">
-    <meta name="keywords" content="quadri elettrici, cablaggi industriali, assemblaggio conto terzi, montaggi in serie, automazione industriale, impianti elettrici civili, elettricista pianiga, cablaggio quadri conto terzi">
+       <meta name="keywords" content="quadri elettrici, cablaggi industriali, assemblaggio conto terzi, montaggi in serie, automazione industriale, impianti elettrici civili, elettricista pianiga, cablaggio quadri conto terzi, riparazione elettroutensili, riparazione elettroutensili pianiga padova venezia">
+
     <meta name="author" content="Caccin Cablaggi">
     <script type="application/ld+json">
 {
@@ -1089,6 +1090,7 @@ gtag('config', 'G-CBG6CS22TY');
                 <li><a href="#">Home</a></li>
                 <li><a href="#azienda">Azienda</a></li>
                 <li><a href="#servizi">Servizi</a></li>
+                 <li><a href="#elettroutensili">Elettroutensili</a></li>
                 <li><a href="#galleria">Portfolio</a></li>
                 <!-- Voce Area Riservata evidenziata -->
                 <li><a href="area.riservata.html" style="color: #ff6b35; font-weight: bold;">🔒 Area Riservata</a></li>
@@ -1222,6 +1224,11 @@ gtag('config', 'G-CBG6CS22TY');
                 <h3>🔌 Manutenzione e Reti</h3>
                 <p>Ricerca guasti immediata su blackout, adeguamento vecchi quadri di casa, installazione di punti presa e cablaggi di rete LAN domestici.</p>
             </div>
+                        <div class="card show">
+                <h3>🛠️ Riparazione Elettroutensili</h3>
+                <p>Riparazione e revisione multimarca <strong>fuori garanzia</strong> di smerigliatrici, trapani, avvitatori, martelli e utensili elettrici/elettromeccanici per artigiani, imprese e privati.</p>
+            </div>
+
         </div>
     </div>
 </section>
@@ -1269,6 +1276,35 @@ gtag('config', 'G-CBG6CS22TY');
         </div>
     </div>
 </section>
+    <section class="section" id="elettroutensili" style="background: #ffffff; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+    <div class="container">
+        <h2>Riparazione Elettroutensili Multimarca</h2>
+        <p class="section-intro">
+            Servizio di riparazione e manutenzione <strong>fuori garanzia</strong> a Pianiga (VE), comodo per artigiani, imprese e privati tra Padova e Venezia.
+        </p>
+        <div class="cards">
+            <div class="card show">
+                <h3>🔍 Diagnosi e Controllo</h3>
+                <p>Verifica di interruttori, cavi, spazzole, indotti, statori, ingranaggi e funzionalità generale per capire subito se conviene riparare o sostituire.</p>
+            </div>
+            <div class="card show">
+                <h3>🧰 Multimarca Fuori Garanzia</h3>
+                <p>Interventi su un'ampia gamma di elettroutensili professionali e hobbistici (es. Bosch, Makita, DeWalt, Milwaukee, Hilti, HiKOKI, Festool e altri brand), senza vincoli di garanzia ufficiale.</p>
+            </div>
+            <div class="card show">
+                <h3>✅ Verifica Finale e Consegna</h3>
+                <p>Prova di funzionamento e controllo di sicurezza elettrica prima della riconsegna in officina a Pianiga, per rimettere l'attrezzatura al lavoro in tempi rapidi.</p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 35px;">
+            <a href="https://wa.me/393392859037?text=Buongiorno%2C%20vorrei%20informazioni%20per%20la%20riparazione%20di%20un%20elettroutensile."
+               class="btn" target="_blank" style="padding: 15px 28px; font-size: 16px;">
+                🛠️ Chiedi Info Riparazione su WhatsApp
+            </a>
+        </div>
+    </div>
+</section>
+
 <section class="section" id="galleria">
     <div class="container">
         <h2>Alcune nostre realizzazioni</h2>
@@ -1310,6 +1346,11 @@ gtag('config', 'G-CBG6CS22TY');
             <button class="faq-question">Quali sono i tempi medi di consegna? <span>+</span></button>
             <div class="faq-answer"><p>L'analisi tecnica viene effettuata in 24/48 ore. I tempi di consegna definitivi vengono concordati in fase di preventivo in base alla complessità e al volume del lotto.</p></div>
         </div>
+                <div class="faq-item">
+            <button class="faq-question">Riparate elettroutensili fuori garanzia di qualsiasi marca? <span>+</span></button>
+            <div class="faq-answer"><p>Effettuiamo riparazioni multimarca fuori garanzia previa verifica tecnica e disponibilità dei ricambi. Non siamo un centro assistenza in garanzia ufficiale del singolo costruttore, ma valutiamo volentieri l'intervento prima di procedere.</p></div>
+        </div>
+
     </div>
         </section>
 
@@ -1711,21 +1752,23 @@ function menuAzienda() {
             ]) 
         },
         { testo: "Officina Polmone", azione: mostraContattoDiretto },
+        { testo: "Riparazione elettroutensili", azione: () => window.open('https://wa.me/393392859037?text=Buongiorno%2C%20vorrei%20informazioni%20per%20la%20riparazione%20di%20un%20elettroutensile.', '_blank') },
         { testo: "Altro / Info", azione: mostraContattoDiretto }
     ]);
 }
 function menuPrivato() {
     botBody.innerHTML = '';
-    botSgaio("Dimmi tutto, come posso rimettere in sesto casa?", [
+    botSgaio("Dimmi tutto, come posso aiutarti?", [
         { testo: "Impianti elettrici", azione: () => 
             botSgaio("Ok, per fornirti un'analisi precisa, descrivimi l'intervento nella sezione dedicata nei preventivi.", [
                 { testo: "Vai ai Preventivi", azione: avviaPreventivo }
             ]) 
         },
-        { testo: "Casette Legno/PVC/All", azione: mostraContattoDiretto },
+        { testo: "Riparazione elettroutensili", azione: () => window.open('https://wa.me/393392859037?text=Buongiorno%2C%20vorrei%20informazioni%20per%20la%20riparazione%20di%20un%20elettroutensile.', '_blank') },
         { testo: "Contatti / Guasti", azione: () => window.open('https://wa.me/393392859037', '_blank') }
     ]);
 }
+
 
     function mostraMenuPrincipale() {
         botBody.innerHTML = ''; 
@@ -1772,6 +1815,7 @@ function apriFormIndustriale() {
     formCivile.style.display = 'none';
     if (btnIndustriale) btnIndustriale.classList.add('active');
     if (btnCivile) btnCivile.classList.remove('active');
+    document.getElementById('preventivo').scrollIntoView({ behavior: 'smooth' });
 }
 
 function apriFormCivile() {
@@ -1779,6 +1823,7 @@ function apriFormCivile() {
     formIndustriale.style.display = 'none';
     if (btnCivile) btnCivile.classList.add('active');
     if (btnIndustriale) btnIndustriale.classList.remove('active');
+    document.getElementById('preventivo').scrollIntoView({ behavior: 'smooth' });
 }
 
 if (btnIndustriale) btnIndustriale.addEventListener('click', apriFormIndustriale);
